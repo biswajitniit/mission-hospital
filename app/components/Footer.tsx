@@ -31,10 +31,10 @@ export default function Footer() {
                           <div>
                               <h4 className="text-lg lg:text-xl font-bold">News &amp; Media</h4>
                               <ul className="flist mt-2 space-y-1.5 text-sm">
-                                  <li><a href="#">News &amp; Events</a></li>
+                                  <li><a href="/news-events">News &amp; Events</a></li>
                                   <li><a href="#">Press Releases</a></li>
                                   <li><a href="#">Gallery</a></li>
-                                  <li><a href="#">Blogs</a></li>
+                                  <li><a href="/blogs">Blogs</a></li>
                                   <li><a href="#">FAQs</a></li>
                               </ul>
                           </div>
@@ -45,7 +45,7 @@ export default function Footer() {
                           <div>
                               <h4 className="text-lg lg:text-xl font-bold">Clinical Departments</h4>
                               <ul className="flist mt-2 space-y-1.5 text-sm">
-                                  <li><a href="#">Cardiology</a></li>
+                                  <li><a href="/cardiology">Cardiology</a></li>
                                   <li><a href="#">Cardiothoracic Surgery</a></li>
                                   <li><a href="#">Neurology</a></li>
                                   <li><a href="#">Orthopaedics</a></li>
@@ -95,10 +95,10 @@ export default function Footer() {
                           <div>
                               <h4 className="text-lg lg:text-xl font-bold">Others Link</h4>
                               <ul className="flist mt-2 space-y-1.5 text-sm">
-                                  <li><a href="health-packages.html">Health Packages</a></li>
+                                  <li><a href="/health-packages">Health Packages</a></li>
                                   <li><a href="#">TPA &amp; Insurance</a></li>
-                                  <li><a href="#">Career</a></li>
-                                  <li><a href="#">Contact Us</a></li>
+                                  <li><a href="/career">Career</a></li>
+                                  <li><a href="/contact-us">Contact Us</a></li>
                               </ul>
                           </div>
                           <div>

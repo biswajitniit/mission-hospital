@@ -52,7 +52,7 @@ export default function Header() {
                               </a>
                           </li>
                           <li>
-                              <a href="health-packages.html"
+                              <a href="/health-packages"
                                   className="xl:[zoom:80%] 2xl:[zoom:100%] package_btn p_btn rounded-full px-4 py-1.5 text-center flex"
                                   title="Book Your Health Packages">
                                   <span className="font-bold text-white text-sm">Book Your <br />Health Packages</span>
@@ -113,7 +113,7 @@ export default function Header() {
                               </div>
                           </div>
                           <div className="group h-full flex items-center">
-                              <a href="specialities.html"
+                              <a href="/specialities"
                                   className="flex items-center gap-1 text-black group-hover:text-primary font-medium h-full cursor-pointer transition duration-200 ease-in-out py-3">
                                   Departments <i className="ti ti-chevron-down transition-transform group-hover:rotate-180"></i>
                               </a>
@@ -221,7 +221,7 @@ export default function Header() {
 
                                       {/* Cardiology */}
                                       <li>
-                                          <a href="#"
+                                          <a href="/cardiology"
                                               className="group flex leading-4 items-center gap-3 text-sm text-gray-700 hover:text-primary font-medium transition">
                                               <div className="bg-primary p-0.5">
                                                   <img src="/assets/images/specialities/icons/cardio-thoracic-vascular-surgery.png"
@@ -511,7 +511,7 @@ export default function Header() {
                                   className="w-[260px] absolute top-12 left-50 bg-gray-100 border-b border-gray-200 shadow-xl opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
                                   <div className="p-5">
                                       <ul className="gap-4 flex flex-col">
-                                          <li><a href="#"
+                                          <li><a href="/admission-process"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">Admission
                                                   Process</a></li>
                                           <li><a href="#"
@@ -586,7 +586,7 @@ export default function Header() {
                               </div>
                           </div>
 
-                          <a href="#"
+                          <a href="/international-patient-desk"
                               className="text-black hover:text-primary font-medium transition duration-200 ease-in-out py-3">International
                               Patients</a>
 
@@ -599,19 +599,19 @@ export default function Header() {
                                   className="w-[260px] absolute top-12 right-0 bg-gray-100 border-b border-gray-200 shadow-xl opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
                                   <div className="p-5">
                                       <ul className="gap-4 flex flex-col">
-                                          <li><a href="#"
+                                          <li><a href="/health-packages"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">Health
                                                   Packages</a></li>
                                           <li><a href="#"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">TPA &
                                                   Insurance</a></li>
-                                          <li><a href="#"
+                                          <li><a href="/career"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">Career</a>
                                           </li>
-                                          <li><a href="#"
+                                          <li><a href="/contact-us"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">Contact
                                                   Us</a></li>
-                                          <li><a href="#"
+                                          <li><a href="/news-events"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">News &
                                                   Events</a></li>
                                           <li><a href="#"
@@ -620,7 +620,7 @@ export default function Header() {
                                           <li><a href="#"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">Gallery</a>
                                           </li>
-                                          <li><a href="#"
+                                          <li><a href="/blogs"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">Blogs</a>
                                           </li>
                                           <li><a href="#"

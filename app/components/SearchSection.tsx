@@ -191,7 +191,7 @@ export default function SearchSection() {
                                   {/* Cardiology */}
                                   <div
                                       className="m-2 bg-white rounded-xl p-4 border border-gray-200 hover:border-primary hover:shadow-[0_3px_10px_rgba(19,99,184,0.15)] transition-all duration-300">
-                                      <a href="cardiology.html" className="dept-card group flex flex-col items-center gap-4">
+                                      <a href="/cardiology" className="dept-card group flex flex-col items-center gap-4">
                                           <div
                                               className="dept-icon-wrap flex-shrink-0 w-14 h-14 rounded-xl bg-blue-50 group-hover:bg-primary flex items-center justify-center transition-all duration-300 p-2">
                                               <img src="/assets/images/specialities/icons/Cardiology.png" alt="Cardiology"

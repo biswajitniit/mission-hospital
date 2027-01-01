@@ -1,14 +1,22 @@
-export default function FloatingWidgets() {
+export default function FloatingWidgets({
+  showBooking = true,
+}: {
+  showBooking?: boolean;
+}) {
   return (
     <>
-          {/* Booking Sticky */}
-          <a href="tel:8687500500"
-              className="fixed right-0 top-48 z-50 text-white hidden md:inline-flex flex-col items-center p-2 rounded-l-md bg-secondary"
-              id="booking">
-              <i className="ti ti-calendar-clock text-2xl"></i>
-              <small className="block text-[10px] transition">Book Appointment</small>
-              <span className="font-bold text-sm transition">8687500500</span>
-          </a>
+          {showBooking && (
+            <>
+              {/* Booking Sticky */}
+              <a href="tel:8687500500"
+                  className="fixed right-0 top-48 z-50 text-white hidden md:inline-flex flex-col items-center p-2 rounded-l-md bg-secondary"
+                  id="booking">
+                  <i className="ti ti-calendar-clock text-2xl"></i>
+                  <small className="block text-[10px] transition">Book Appointment</small>
+                  <span className="font-bold text-sm transition">8687500500</span>
+              </a>
+            </>
+          )}
 
           {/* Chatbot */}
           <div className="fixed right-5 bottom-5 z-50 flex flex-col items-center">
