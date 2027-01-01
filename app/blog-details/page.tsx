@@ -125,7 +125,7 @@ export default function BlogDetailsPage() {
                           <div className="rounded-xl bg-blue-50 border border-blue-100 p-5 sm:p-6 !my-7">
                               <h3 className="text-lg font-bold text-primary mb-2">When to Book a Non-Emergency Consultation</h3>
                               <p>Consider a cardiology appointment if you have recurring unexplained chest discomfort, reduced exercise tolerance, palpitations, several cardiovascular risk factors, or a significant family history. If symptoms are sudden or severe, seek emergency care instead of waiting for an appointment.</p>
-                              <a href="doctors.html" className="inline-flex items-center gap-2 mt-4 font-semibold text-sm text-primary hover:underline">Explore Our Doctors <i className="ti ti-arrow-right" aria-hidden="true"></i></a>
+                              <a href="/doctors" className="inline-flex items-center gap-2 mt-4 font-semibold text-sm text-primary hover:underline">Explore Our Doctors <i className="ti ti-arrow-right" aria-hidden="true"></i></a>
                           </div>
 
                           <h2 id="heart-care-at-mission-hospital" className="scroll-mt-28 !mt-9 text-2xl font-bold text-slate-900">Heart Care at The Mission Hospital</h2>
@@ -153,7 +153,7 @@ export default function BlogDetailsPage() {
                                   <h2 className="text-xl font-bold text-slate-900">Have Questions About Your Heart Health?</h2>
                                   <p className="mt-1.5 text-sm leading-relaxed text-slate-600">For symptoms, appointments and personalised medical advice, speak with a qualified healthcare professional. Please avoid sharing sensitive medical information in public comments.</p>
                                   <div className="flex flex-wrap items-center gap-3 mt-4">
-                                      <a href="doctors.html" className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-5 py-2.5 text-sm font-bold text-white hover:bg-tertiary transition">Find a Doctor <i className="ti ti-arrow-right" aria-hidden="true"></i></a>
+                                      <a href="/doctors" className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-5 py-2.5 text-sm font-bold text-white hover:bg-tertiary transition">Find a Doctor <i className="ti ti-arrow-right" aria-hidden="true"></i></a>
                                       <a href="tel:+918687500500" className="inline-flex items-center gap-2 text-primary font-semibold text-sm hover:underline"><i className="ti ti-phone" aria-hidden="true"></i> +91 86875 00500</a>
                                   </div>
                               </div>
@@ -205,7 +205,7 @@ export default function BlogDetailsPage() {
                           <span className="text-xs uppercase font-bold tracking-widest text-blue-100 block mb-2">The Mission Hospital</span>
                           <h3 className="text-xl font-bold mb-2">Your Health Comes First</h3>
                           <p className="text-sm text-blue-50 mb-5 leading-relaxed">Looking for specialist guidance? Explore our doctors and contact the hospital for appointment information.</p>
-                          <a href="doctors.html" className="block text-center text-sm font-bold bg-white text-primary py-2.5 px-4 rounded-lg hover:bg-blue-50 transition">Find a Doctor <i className="ti ti-arrow-right ml-1" aria-hidden="true"></i></a>
+                          <a href="/doctors" className="block text-center text-sm font-bold bg-white text-primary py-2.5 px-4 rounded-lg hover:bg-blue-50 transition">Find a Doctor <i className="ti ti-arrow-right ml-1" aria-hidden="true"></i></a>
                           <a href="tel:9800881600" className="mt-3 flex items-center justify-center gap-2 text-xs font-semibold text-white hover:underline"><i className="ti ti-phone-call" aria-hidden="true"></i> Emergency: 9800881600</a>
                       </div>
                   </aside>

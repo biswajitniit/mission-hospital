@@ -33,7 +33,7 @@ export default function Footer() {
                               <ul className="flist mt-2 space-y-1.5 text-sm">
                                   <li><a href="/news-events">News &amp; Events</a></li>
                                   <li><a href="#">Press Releases</a></li>
-                                  <li><a href="#">Gallery</a></li>
+                                  <li><a href="/gallery">Gallery</a></li>
                                   <li><a href="/blogs">Blogs</a></li>
                                   <li><a href="#">FAQs</a></li>
                               </ul>
@@ -68,7 +68,7 @@ export default function Footer() {
                           <div>
                               <h4 className="text-lg lg:text-xl font-bold">Doctors &amp; Patients</h4>
                               <ul className="flist mt-2 space-y-1.5 text-sm">
-                                  <li><a href="#">Find a Doctor</a></li>
+                                  <li><a href="/doctors">Find a Doctor</a></li>
                                   <li><a href="#">Patient Corner</a></li>
                               </ul>
                           </div>

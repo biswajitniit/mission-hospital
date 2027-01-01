@@ -108,7 +108,7 @@ export default function NewsEventsPage() {
                               </p>
                               <h2 className="text-xl font-bold text-gray-900 md:text-2xl">A Team Focused on Every Patient</h2>
                               <p className="text-sm leading-relaxed text-gray-600 md:text-base">Meet the collaborative approach behind compassionate, patient-focused care at The Mission Hospital, Durgapur.</p>
-                              <a href="doctors.html"
+                              <a href="/doctors"
                                   className="inline-flex items-center font-semibold text-secondary transition hover:text-primary">
                                   Meet Our Doctors <i className="ti ti-arrow-right ms-2" aria-hidden="true"></i>
                               </a>

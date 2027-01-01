@@ -499,7 +499,7 @@ export default function Header() {
                               </div>
                           </div>
 
-                          <a href="doctors.html"
+                          <a href="/doctors"
                               className="text-black hover:text-primary font-medium transition duration-200 ease-in-out py-3">Doctors</a>
 
                           <div className="group h-full flex items-center">
@@ -617,7 +617,7 @@ export default function Header() {
                                           <li><a href="#"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">Press
                                                   Releases</a></li>
-                                          <li><a href="#"
+                                          <li><a href="/gallery"
                                                   className="block text-sm text-gray-700 hover:text-primary font-medium">Gallery</a>
                                           </li>
                                           <li><a href="/blogs"

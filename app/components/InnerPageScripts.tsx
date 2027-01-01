@@ -9,7 +9,9 @@ type InnerPageName =
   | "cardiology"
   | "career"
   | "contact-us"
+  | "doctors"
   | "drArijit-ghosh"
+  | "gallery"
   | "health-packages"
   | "international-patient-desk"
   | "news-events"
@@ -242,6 +244,7 @@ const SLICK_PAGES = new Set<InnerPageName>([
   "cardiology",
   "career",
   "drArijit-ghosh",
+  "gallery",
   "international-patient-desk",
 ]);
 
@@ -798,6 +801,172 @@ export default function InnerPageScripts({ page }: { page: InnerPageName }) {
         });
     }
 
+    if (page === "gallery") {
+      const galleryAlbums: Record<string, string[]> = {
+        infrastructure: [
+          "photo-1587351021759-3e566b6af7cc",
+          "photo-1551076805-e1869033e561",
+          "photo-1538108149393-fbbd81895907",
+          "photo-1586773860418-d37222d8fce3",
+        ],
+        "patient-care": [
+          "photo-1576091160399-112ba8d25d1d",
+          "photo-1559757148-5c350d0d3c56",
+          "photo-1551190822-a9333d879b1f",
+          "photo-1585435557343-3b092031a831",
+        ],
+        "medical-team": [
+          "photo-1579684385127-1ef15d508118",
+          "photo-1551601651-2a8555f1a136",
+          "photo-1631815588090-d4bfec5b1ccb",
+          "photo-1551076805-e1869033e561",
+        ],
+        events: [
+          "photo-1511632765486-a01980e01a18",
+          "photo-1612531386530-97286d97c2d2",
+          "photo-1576091160550-2173dba999ef",
+          "photo-1504813184591-01572f98c85f",
+        ],
+        "behind-the-scenes": [
+          "photo-1584982751601-97dcc096659c",
+          "photo-1584515933487-779824d29309",
+          "photo-1587854692152-cbe660dbde88",
+          "photo-1584820927498-cfe5211fd8bf",
+        ],
+        "community-outreach": [
+          "photo-1532938911079-1b06ac7ceec7",
+          "photo-1505751172876-fa1923c5c528",
+          "photo-1559757148-5c350d0d3c56",
+          "photo-1612531386530-97286d97c2d2",
+        ],
+        facilities: [
+          "photo-1586773860418-d37222d8fce3",
+          "photo-1582719471384-894fbb16e074",
+          "photo-1538108149393-fbbd81895907",
+          "photo-1587351021759-3e566b6af7cc",
+        ],
+        "health-awareness": [
+          "photo-1505751172876-fa1923c5c528",
+          "photo-1579684453423-f84349ef60b0",
+          "photo-1551190822-a9333d879b1f",
+          "photo-1585435557343-3b092031a831",
+        ],
+      };
+
+      const galleryModal = document.getElementById(
+        "gallery-modal"
+      ) as HTMLDialogElement | null;
+      const galleryModalTitle = document.getElementById("gallery-modal-title");
+      const galleryModalCount = document.getElementById("gallery-modal-count");
+      const galleryModalImage = document.getElementById(
+        "gallery-modal-image"
+      ) as HTMLImageElement | null;
+      const galleryModalThumbnails = document.getElementById(
+        "gallery-modal-thumbnails"
+      );
+      const closeGalleryBtn = document.getElementById("gallery-modal-close");
+      let galleryOpener: HTMLElement | null = null;
+
+      if (
+        galleryModal &&
+        galleryModalTitle &&
+        galleryModalCount &&
+        galleryModalImage &&
+        galleryModalThumbnails
+      ) {
+        const setGalleryImage = (
+          photoId: string,
+          index: number,
+          selectedButton: HTMLButtonElement
+        ) => {
+          galleryModalImage.src = `https://images.unsplash.com/${photoId}?auto=format&fit=crop&w=1600&q=85`;
+          galleryModalImage.alt = `${galleryModalTitle.textContent} - Photo ${index + 1}`;
+          galleryModalThumbnails.querySelectorAll("button").forEach((btn) => {
+            btn.classList.remove("border-primary");
+            btn.classList.add("border-transparent");
+            btn.setAttribute("aria-pressed", "false");
+          });
+          selectedButton.classList.remove("border-transparent");
+          selectedButton.classList.add("border-primary");
+          selectedButton.setAttribute("aria-pressed", "true");
+        };
+
+        const openGallery = (card: HTMLElement) => {
+          const galleryId = card.dataset.galleryId;
+          const photos = galleryId ? galleryAlbums[galleryId] : undefined;
+          if (!photos) return;
+
+          galleryOpener = card;
+          galleryModalTitle.textContent =
+            card.querySelector("h2")?.textContent || "";
+          galleryModalCount.textContent = `${photos.length} Photos`;
+          galleryModalThumbnails.replaceChildren();
+
+          photos.forEach((photoId, index) => {
+            const thumb = document.createElement("button");
+            thumb.type = "button";
+            thumb.className =
+              "h-20 w-20 shrink-0 overflow-hidden rounded-xl border-2 border-transparent transition focus:outline-none focus:ring-2 focus:ring-primary md:h-28 md:w-auto";
+            thumb.setAttribute("aria-label", `Show photo ${index + 1}`);
+            thumb.setAttribute("aria-pressed", "false");
+
+            const img = document.createElement("img");
+            img.src = `https://images.unsplash.com/${photoId}?auto=format&fit=crop&w=360&q=80`;
+            img.alt = "";
+            img.loading = "lazy";
+            img.className = "h-full w-full object-cover";
+            thumb.append(img);
+
+            thumb.addEventListener("click", () =>
+              setGalleryImage(photoId, index, thumb)
+            );
+            galleryModalThumbnails.append(thumb);
+          });
+
+          const first = galleryModalThumbnails
+            .firstElementChild as HTMLButtonElement | null;
+          if (first) setGalleryImage(photos[0], 0, first);
+          galleryModal.showModal();
+        };
+
+        document
+          .querySelectorAll<HTMLElement>("[data-gallery-id]")
+          .forEach((card) => {
+            const onClick = () => openGallery(card);
+            const onKeyDown = (event: KeyboardEvent) => {
+              if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openGallery(card);
+              }
+            };
+            card.addEventListener("click", onClick);
+            card.addEventListener("keydown", onKeyDown);
+            cleanups.push(() => {
+              card.removeEventListener("click", onClick);
+              card.removeEventListener("keydown", onKeyDown);
+            });
+          });
+
+        const onCloseClick = () => galleryModal.close();
+        const onBackdropClick = (event: MouseEvent) => {
+          if (event.target === galleryModal) galleryModal.close();
+        };
+        const onClose = () => {
+          galleryOpener?.focus();
+          galleryOpener = null;
+        };
+
+        closeGalleryBtn?.addEventListener("click", onCloseClick);
+        galleryModal.addEventListener("click", onBackdropClick);
+        galleryModal.addEventListener("close", onClose);
+        cleanups.push(() => {
+          closeGalleryBtn?.removeEventListener("click", onCloseClick);
+          galleryModal.removeEventListener("click", onBackdropClick);
+          galleryModal.removeEventListener("close", onClose);
+        });
+      }
+    }
+
     if (page === "health-packages") {
       const packageCardGrid = document.getElementById("package-card-grid");
       const packageLoadStatus = document.getElementById("package-load-status");
@@ -1045,6 +1214,27 @@ export default function InnerPageScripts({ page }: { page: InnerPageName }) {
               .removeClass("bg-gray-100 text-slate-700");
           });
           cleanups.push(() => dateEl.off("click", ".date-card"));
+        }
+      }
+
+      if (page === "gallery") {
+        const sel = ".career-marquee";
+        const el = $(sel);
+        if (el.length && !el.hasClass("slick-initialized")) {
+          slickSelectors.push(sel);
+          el.slick({
+            infinite: true,
+            autoplay: true,
+            autoplaySpeed: 0,
+            speed: 6000,
+            focusOnSelect: true,
+            cssEase: "linear",
+            arrows: false,
+            dots: false,
+            variableWidth: true,
+            adaptiveHeight: false,
+            rtl: false,
+          });
         }
       }
 

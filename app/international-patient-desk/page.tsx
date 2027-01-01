@@ -274,7 +274,7 @@ export default function InternationalPatientDeskPage() {
                           <h2 className="text-3xl font-bold text-tertiary sm:text-4xl">Care across key specialties</h2>
                           <p className="leading-relaxed text-gray-600">Explore selected specialties and meet members of our medical team. Your care team will depend on your individual needs.</p>
                       </div>
-                      <a href="doctors.html" className="inline-flex w-fit items-center gap-2 font-bold text-primary hover:text-secondary">View all doctors <i className="ti ti-arrow-right"></i></a>
+                      <a href="/doctors" className="inline-flex w-fit items-center gap-2 font-bold text-primary hover:text-secondary">View all doctors <i className="ti ti-arrow-right"></i></a>
                   </div>
                   <div className="relative px-4 lg:px-0">
                       <div className="doctors-slider">
@@ -296,7 +296,7 @@ export default function InternationalPatientDeskPage() {
                                   <div className="px-2 py-4 text-center">
                                       <h3 className="text-base font-bold text-tertiary xl:text-xl">Dr. Shantanu Kumar Das</h3>
                                       <p className="mt-2 min-h-10 line-clamp-2 text-xs text-tertiary lg:text-sm xl:min-h-12 xl:text-base" title="Pulmonology &amp; Respiratory Medicine">Pulmonology &amp; Respiratory Medicine</p>
-                                      <a href="doctors.html" className="mt-4 inline-flex items-center gap-3 border border-tertiary px-3 py-1.5 text-xs font-medium text-tertiary transition hover:bg-tertiary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tertiary lg:px-5 lg:py-2.5 lg:text-sm">
+                                      <a href="/doctors" className="mt-4 inline-flex items-center gap-3 border border-tertiary px-3 py-1.5 text-xs font-medium text-tertiary transition hover:bg-tertiary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tertiary lg:px-5 lg:py-2.5 lg:text-sm">
                                           VIEW DOCTORS <i className="ti ti-arrow-right text-lg leading-none"></i>
                                       </a>
                                   </div>
@@ -308,7 +308,7 @@ export default function InternationalPatientDeskPage() {
                                   <div className="px-2 py-4 text-center">
                                       <h3 className="text-base font-bold text-tertiary xl:text-xl">Dr. Urmi Sanyal</h3>
                                       <p className="mt-2 min-h-10 line-clamp-2 text-xs text-tertiary lg:text-sm xl:min-h-12 xl:text-base" title="Obstetrics &amp; Gynaecology">Obstetrics &amp; Gynaecology</p>
-                                      <a href="doctors.html" className="mt-4 inline-flex items-center gap-3 border border-tertiary px-3 py-1.5 text-xs font-medium text-tertiary transition hover:bg-tertiary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tertiary lg:px-5 lg:py-2.5 lg:text-sm">
+                                      <a href="/doctors" className="mt-4 inline-flex items-center gap-3 border border-tertiary px-3 py-1.5 text-xs font-medium text-tertiary transition hover:bg-tertiary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tertiary lg:px-5 lg:py-2.5 lg:text-sm">
                                           VIEW DOCTORS <i className="ti ti-arrow-right text-lg leading-none"></i>
                                       </a>
                                   </div>
@@ -320,7 +320,7 @@ export default function InternationalPatientDeskPage() {
                                   <div className="px-2 py-4 text-center">
                                       <h3 className="text-base font-bold text-tertiary xl:text-xl">Dr. Rahul Bose</h3>
                                       <p className="mt-2 min-h-10 line-clamp-2 text-xs text-tertiary lg:text-sm xl:min-h-12 xl:text-base" title="Cardiothoracic &amp; Vascular Surgery">Cardiothoracic &amp; Vascular Surgery</p>
-                                      <a href="doctors.html" className="mt-4 inline-flex items-center gap-3 border border-tertiary px-3 py-1.5 text-xs font-medium text-tertiary transition hover:bg-tertiary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tertiary lg:px-5 lg:py-2.5 lg:text-sm">
+                                      <a href="/doctors" className="mt-4 inline-flex items-center gap-3 border border-tertiary px-3 py-1.5 text-xs font-medium text-tertiary transition hover:bg-tertiary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tertiary lg:px-5 lg:py-2.5 lg:text-sm">
                                           VIEW DOCTORS <i className="ti ti-arrow-right text-lg leading-none"></i>
                                       </a>
                                   </div>
@@ -332,7 +332,7 @@ export default function InternationalPatientDeskPage() {
                                   <div className="px-2 py-4 text-center">
                                       <h3 className="text-base font-bold text-tertiary xl:text-xl">Dr. Urmi Sanyal</h3>
                                       <p className="mt-2 min-h-10 line-clamp-2 text-xs text-tertiary lg:text-sm xl:min-h-12 xl:text-base" title="Obstetrics &amp; Gynaecology">Obstetrics &amp; Gynaecology</p>
-                                      <a href="doctors.html" className="mt-4 inline-flex items-center gap-3 border border-tertiary px-3 py-1.5 text-xs font-medium text-tertiary transition hover:bg-tertiary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tertiary lg:px-5 lg:py-2.5 lg:text-sm">
+                                      <a href="/doctors" className="mt-4 inline-flex items-center gap-3 border border-tertiary px-3 py-1.5 text-xs font-medium text-tertiary transition hover:bg-tertiary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tertiary lg:px-5 lg:py-2.5 lg:text-sm">
                                           VIEW DOCTORS <i className="ti ti-arrow-right text-lg leading-none"></i>
                                       </a>
                                   </div>
